@@ -79,6 +79,8 @@ strength gives the axle. They do this only while the car moves.
 | `t5-kl15-aktiv` | 3AA F in a T5 (PQ25): pressures saved at Kl 15 off, and the Aktiv row | `FL_3AA907273___0011` | In a T5 |
 | `aktiv-3aa-h` | 3AA H on PQ: the Aktiv row | `FL_3AA907273___0012` | In a car |
 | `amarok-pq` | 2H6 app on a PQ car with 5Q0 907 275 B sensors: no C114CF0, and the Aktiv row | `FL_2H6907273___0003` | In a car |
+| `amarok-pq-bap30` | `amarok-pq` that tells the cluster BAP 3.0 / DF 4.0, for older PQ clusters with only a 3.0 RDK object (see [`docs/amarok-pq-bap30.md`](docs/amarok-pq-bap30.md)) | `FL_2H6907273___0003` | In a car (Golf 6, cluster SW 0607) |
+| `amarok-pq-bap30-a0loc` | `amarok-pq-bap30` that also learns the wheel positions from `0xA0` telegrams, for sensors that send the rotation direction only there (Autel MX-Sensor); fixes C1239F0 (see [`docs/amarok-pq-bap30-a0loc.md`](docs/amarok-pq-bap30-a0loc.md)) | `FL_2H6907273___0003` | In a car (Golf 6, cluster SW 0607, Autel MX-Sensor), in diagnostic builds with the same insert |
 | `t5-kl15-aktiv-temp` | `t5-kl15-aktiv` and tyre temperatures | `FL_3AA907273___0011` | Base in a T5, temperatures in the emulator |
 | `aktiv-3aa-h-temp` | `aktiv-3aa-h` and tyre temperatures | `FL_3AA907273___0012` | Base in a car, temperatures in the emulator |
 | `amarok-pq-temp` | `amarok-pq` and tyre temperatures | `FL_2H6907273___0003` | Base in a car, temperatures in the emulator |

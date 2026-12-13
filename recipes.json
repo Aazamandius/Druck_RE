@@ -49,6 +49,46 @@
       }
     }
   },
+  "amarok-pq-bap30": {
+    "title": "amarok-pq plus BAP 3.0 / DF 4.0 for LSG 07, so PQ clusters with only a 3.0 RDK object (Golf 6 5K0920872 SW 0607, 873C 0821) accept the 2H6 app",
+    "part": "2H6 907 273, SW 0003 (on a 5Q0 907 273 module)",
+    "status": "car (Golf 6, cluster 5K0920872 SW 0607): no cluster faults, full load raises the rear target",
+    "suffix": "PQ_BAP30",
+    "doc": "docs/amarok-pq-bap30.md",
+    "flash_id": "FL_2H69072730003",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "c3414b4c831238344b30e83793637ca0b5b5383f1ee18f5fe19ac8f8b6dead1a",
+        "out": "f999cb85ddc4f072c8135f53ecca9c0492b0a7cf34b5ac1fd08828077b0a48a0",
+        "ips": "recipes/amarok-pq-bap30/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "8e58163f094ad02581a9771477cbb69f50f76538c890ceae73f88c7efa5777a7",
+        "out": "4ad9f457f6e9980607bd6ce6a0c653aff3f4be1fd7eacf723c4edc68b680b4db",
+        "ips": "recipes/amarok-pq-bap30/DB_51DATA.ips"
+      }
+    }
+  },
+  "amarok-pq-bap30-a0loc": {
+    "title": "amarok-pq-bap30 plus wheel localization from type 0xA0 telegrams (direction only there, e.g. Autel MX-Sensor), and a non-sticky reverse check",
+    "part": "2H6 907 273, SW 0003 (on a 5Q0 907 273 module)",
+    "status": "car (Golf 6, cluster 5K0920872 SW 0607, Autel MX-Sensor): all four positions learned, pressures on the cluster, no faults; the same bytes ran in the diagnostic builds DIAG10-13, this exact file not flashed yet",
+    "suffix": "PQ_BAP30_A0LOC",
+    "doc": "docs/amarok-pq-bap30-a0loc.md",
+    "flash_id": "FL_2H69072730003",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "c3414b4c831238344b30e83793637ca0b5b5383f1ee18f5fe19ac8f8b6dead1a",
+        "out": "17a2cab378266f58a27e9c8f2718c76181567d365dc30da3b26ddfc235256ada",
+        "ips": "recipes/amarok-pq-bap30-a0loc/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "8e58163f094ad02581a9771477cbb69f50f76538c890ceae73f88c7efa5777a7",
+        "out": "4ad9f457f6e9980607bd6ce6a0c653aff3f4be1fd7eacf723c4edc68b680b4db",
+        "ips": "recipes/amarok-pq-bap30-a0loc/DB_51DATA.ips"
+      }
+    }
+  },
   "t5-kl15-aktiv-temp": {
     "title": "t5-kl15-aktiv plus tyre temperatures (BAP FCT 0x12) announced to the cluster",
     "part": "3AA 907 273 F, SW 0011",
