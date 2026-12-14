@@ -210,5 +210,25 @@
         "ips": "recipes/t5-kl15-aktiv-temp-mib2/DB_51DATA.ips"
       }
     }
+  },
+  "amarok-pq-bap30-a0loc-mib-ecall": {
+    "title": "amarok-pq-bap30-a0loc plus the MIB STD2 PQ head unit as BAP LSG 0x33 (eCall) next to the cluster: tyre pressures, load and tyre type on the head unit; needs a gateway route and an HMI insert",
+    "part": "2H6 907 273, SW 0003 (on a 5Q0 907 273 module)",
+    "status": "car (Golf 6, cluster 5K0920872 SW 0607, MIB STD2 PQ P0480T with the RDK bridge HMI insert): cluster as with amarok-pq-bap30-a0loc; pressures, load and tyre type shown and selectable on the head unit",
+    "suffix": "PQ_BAP30_A0LOC_MIB_ECALL",
+    "doc": "docs/amarok-pq-bap30-a0loc-mib-ecall.md",
+    "flash_id": "FL_2H69072730003",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "c3414b4c831238344b30e83793637ca0b5b5383f1ee18f5fe19ac8f8b6dead1a",
+        "out": "4c994d5de754a1976dfeea0042da1c255b832b3097df5d586053cfe53856bb9d",
+        "ips": "recipes/amarok-pq-bap30-a0loc-mib-ecall/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "8e58163f094ad02581a9771477cbb69f50f76538c890ceae73f88c7efa5777a7",
+        "out": "340cad42cc9550bb42e7ab6d27ec27e63705ef1f461f4d9fb1739a2997fa97ad",
+        "ips": "recipes/amarok-pq-bap30-a0loc-mib-ecall/DB_51DATA.ips"
+      }
+    }
   }
 }
